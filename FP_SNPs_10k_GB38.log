@@ -1,0 +1,43 @@
+2026-12-12T18:25:31+0300 INFO Начало обработки. Вход=FP_SNPs_10k_GB38_twoAllelsFormat.tsv, выход=FP_SNPs_10k_GB38_REF_ALT.tsv, референс=/ref/GRCh38.d1.vd1_mainChr/sepChrs
+2026-12-12T18:25:32+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr1.fa, длина 248956422
+2026-12-12T18:25:33+0300 WARNING Пропуск [allele_mismatch], строка 420, chr1:145899155 rs2274617, FASTA=G, аллели=T/C
+2026-12-12T18:25:34+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr2.fa, длина 242193529
+2026-12-12T18:25:35+0300 INFO Проверено 1000 строк
+2026-12-12T18:25:37+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr3.fa, длина 198295559
+2026-12-12T18:25:38+0300 INFO Проверено 2000 строк
+2026-12-12T18:25:39+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr4.fa, длина 190214555
+2026-12-12T18:25:41+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr5.fa, длина 181538259
+2026-12-12T18:25:41+0300 INFO Проверено 3000 строк
+2026-12-12T18:25:43+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr6.fa, длина 170805979
+2026-12-12T18:25:44+0300 INFO Проверено 4000 строк
+2026-12-12T18:25:44+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr7.fa, длина 159345973
+2026-12-12T18:25:45+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr8.fa, длина 145138636
+2026-12-12T18:25:46+0300 INFO Проверено 5000 строк
+2026-12-12T18:25:46+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr9.fa, длина 138394717
+2026-12-12T18:25:47+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr10.fa, длина 133797422
+2026-12-12T18:25:48+0300 WARNING Пропуск [allele_mismatch], строка 5967, chr10:47420743 rs4342964, FASTA=G, аллели=T/C
+2026-12-12T18:25:48+0300 WARNING Пропуск [allele_mismatch], строка 5968, chr10:47320207 rs11204215, FASTA=T, аллели=C/A
+2026-12-12T18:25:48+0300 WARNING Пропуск [allele_mismatch], строка 5969, chr10:47268342 rs12414155, FASTA=A, аллели=T/C
+2026-12-12T18:25:48+0300 WARNING Пропуск [allele_mismatch], строка 5970, chr10:47099482 rs2790937, FASTA=T, аллели=G/A
+2026-12-12T18:25:48+0300 WARNING Пропуск [allele_mismatch], строка 5977, chr10:46031829 rs10994675, FASTA=C, аллели=A/G
+2026-12-12T18:25:48+0300 INFO Проверено 6000 строк
+2026-12-12T18:25:49+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr11.fa, длина 135086622
+2026-12-12T18:25:49+0300 WARNING Пропуск [allele_mismatch], строка 6508, chr11:54678670 rs527464, FASTA=G, аллели=C/T
+2026-12-12T18:25:50+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr12.fa, длина 133275309
+2026-12-12T18:25:50+0300 INFO Проверено 7000 строк
+2026-12-12T18:25:51+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr13.fa, длина 114364328
+2026-12-12T18:25:52+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr14.fa, длина 107043718
+2026-12-12T18:25:53+0300 INFO Проверено 8000 строк
+2026-12-12T18:25:53+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr15.fa, длина 101991189
+2026-12-12T18:25:53+0300 WARNING Пропуск [allele_mismatch], строка 8062, chr15:22907410 rs7174982, FASTA=G, аллели=T/C
+2026-12-12T18:25:53+0300 WARNING Пропуск [allele_mismatch], строка 8063, chr15:22832212 rs4778334, FASTA=A, аллели=T/C
+2026-12-12T18:25:54+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr16.fa, длина 90338345
+2026-12-12T18:25:54+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr17.fa, длина 83257441
+2026-12-12T18:25:55+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr18.fa, длина 80373285
+2026-12-12T18:25:55+0300 INFO Проверено 9000 строк
+2026-12-12T18:25:55+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr19.fa, длина 58617616
+2026-12-12T18:25:56+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr20.fa, длина 64444167
+2026-12-12T18:25:56+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr21.fa, длина 46709983
+2026-12-12T18:25:57+0300 INFO Референс /ref/GRCh38.d1.vd1_mainChr/sepChrs/chr22.fa, длина 50818468
+2026-12-12T18:25:57+0300 INFO Проверено 10000 строк
+2026-12-12T18:25:57+0300 INFO Готово. Проверено=10000, записано=9991 (REF=allele1: 3650, REF=allele2: 6341), пропущено=9 (расхождение: 9, неоднозначная база: 0, вне хромосомы: 0)
